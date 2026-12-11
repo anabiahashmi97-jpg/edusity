@@ -1,0 +1,21 @@
+.title {
+    text-align: center;
+    color: #212EA0;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 64px 0 28px;
+}
+
+.title h2 {
+    color: #000f38;
+    font-size: clamp(26px, 4vw, 36px);
+    margin-top: 5px;
+    text-transform: none;
+}
+
+@media (max-width: 600px) {
+    .title {
+        margin: 48px 0 22px;
+    }
+}

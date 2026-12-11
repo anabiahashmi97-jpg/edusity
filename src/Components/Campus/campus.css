@@ -1,0 +1,39 @@
+.campus {
+    margin: 80px auto;
+    width: 90%;
+    text-align: center;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@media (max-width: 800px) {
+    .campus {
+        width: 100%;
+        margin: 55px auto;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery {
+        gap: 10px;
+        margin-bottom: 28px;
+    }
+}
+
