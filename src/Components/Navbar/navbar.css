@@ -161,6 +161,14 @@ nav ul li:not(:last-child):hover::after {
     margin-top: 6px;
     padding: 13px 14px;
     color: #212121;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  nav ul.nav-menu li:last-child .btn:hover,
+  nav ul.nav-menu li:last-child .btn:focus-visible,
+  nav ul.nav-menu li:last-child .btn:active {
+    background-color: #212121;
+    color: #fff;
   }
 }
 
